@@ -1,0 +1,26 @@
+{
+  "name": "ASSEMBLY HOUSE \u2014 Ambient Electro-House Assembly",
+  "short_name": "Assembly House",
+  "description": "Interactive Expo '85 isometric assembly-line synthesizer and ambient electro-house sequencer by Kai Kleinbard. Route workpieces across modular tracks to trigger Web Audio harmonies, upload custom tracks, record sessions, and save track versions.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#5FA7C6",
+  "theme_color": "#5FA7C6",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    }
+  ]
+}
